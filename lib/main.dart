@@ -11,6 +11,12 @@ class Calculator_App extends StatelessWidget {
       home: Scaffold(
         appBar: AppBar(title: Text("Calculator App")),
         body: Center(child: Text("Welcome to the Calculator App!")),
+        floatingActionButton: FloatingActionButton(
+          onPressed: () {
+            // Action to perform when the button is pressed
+          },
+          child: Icon(Icons.add),
+        ),
       ),
     );
   }
