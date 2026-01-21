@@ -9,13 +9,37 @@ class Calculator_App extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       home: Scaffold(
-        appBar: AppBar(title: Text("Calculator App")),
-        body: Center(child: Text("Welcome to the Calculator App!")),
-        floatingActionButton: FloatingActionButton(
-          onPressed: () {
-            // Action to perform when the button is pressed
-          },
-          child: Icon(Icons.add),
+        backgroundColor: Colors.blueGrey,
+        appBar: AppBar(
+          title: Text("BMI Calculator App"),
+          backgroundColor: Colors.blueGrey,
+        ),
+        body: Expanded(
+          child: Container(
+            padding: EdgeInsets.fromLTRB(70.0, 0, 25.0, 90.0),
+            child: Column(
+              
+              children: [
+                Flexible(
+                  child: Column(
+                    mainAxisAlignment: MainAxisAlignment.center,
+                    children: [
+                      Text(
+                        "Welcome to the BMI Calculator App!",
+                        style: TextStyle(
+                          fontSize: 34,
+                          fontWeight: FontWeight.bold,
+                          color: Colors.white,
+                        ),
+                       
+                      ),
+                      
+                    ],
+                  ),
+                ),
+              ],
+            ),
+          ),
         ),
       ),
     );
